@@ -15,8 +15,7 @@
   "dependencies": {
     "@types/js-yaml": "^3.0.0",
     "js-yaml": "^3.0.0",
-    "remark-frontmatter": "^2.0.0",
-    "unist-util-visit": "^2.0.0"
+    "remark-frontmatter": "^2.0.0"
   },
   "peerDependencies": {
     "bytemd": "*"
